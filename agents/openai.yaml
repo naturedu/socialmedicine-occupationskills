@@ -1,0 +1,4 @@
+interface:
+  display_name: "社会医学与卫生事业管理求职"
+  short_description: "对照招聘公告和求职经历，选岗位、查专业资格、改简历、练面试"
+  default_prompt: "用 $socialmedicine-occupationskills 对照这份招聘公告和我的经历，判断能否报考，改一条简历，再出一道岗位模拟题。"
